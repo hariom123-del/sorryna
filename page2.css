@@ -1,0 +1,35 @@
+.radial{
+    background: radial-gradient(orange 20%,rgb(97, 3, 97));
+    height: 100vh;
+}
+#pic1{
+    margin-left: 380px;
+    margin-top: 100px;
+
+}
+#text{
+    text-align: center;
+    font-size: larger;
+    margin-top: 10px;
+    font-weight: bolder;
+}
+.box{
+    border-radius: 50%;
+    width: 100px;
+    height: 50px;
+    margin-left: 400px;
+    margin-top: 20px;
+}
+.box:hover{
+    background: red;
+}
+.box2{
+    border-radius: 50%;
+    width: 100px;
+    height: 50px;
+    margin-left: 400px;
+    margin-top: 20px;
+}
+.box2:hover{
+    background:blue;
+}

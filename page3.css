@@ -1,0 +1,17 @@
+.radial{
+    background: radial-gradient(orange 20%,rgb(97, 3, 97));
+    height: 100vh;
+}
+.text{
+    font-size: xx-large;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 200px;
+}
+.text3{
+    font-size: xx-large;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 100px;
+    color:red;
+}

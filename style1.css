@@ -1,0 +1,75 @@
+.radial{
+    background: radial-gradient(orange 20%,rgb(97, 3, 97));
+    height: 100vh;
+}
+
+.front{
+    font-size: 100px;
+    text-align: center;
+    margin-top:400px;
+    animation-duration: 5s;
+    animation-delay: 0s;
+    animation-name: hello;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    
+}
+@keyframes hello{
+    0%{
+        transform: translateX(-20px);
+    }
+    50%{
+        transform: translateX(20px);
+    }
+    100%{
+        transform: translateX(-20px);
+    }
+}
+.scroll{
+    font-size: larger;
+    font-weight: bolder;
+    color:transparent;
+    background: linear-gradient(red,black);
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-align: center;
+    animation-duration: 4s;
+    animation-delay: 0s;
+    animation-name: s1;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes s1{
+    0%{
+        transform: scale(0);
+    }
+    50%{
+        transform: scaleZ(3);
+    }
+    100%{
+        transform: scaleZ(-3);
+    }
+}
+.box{
+    margin-left: 540px;
+    margin-top: 150px;
+     animation-duration: 4s;
+    animation-delay: 0s;
+    animation-name: s2;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes s2{
+    0%{
+        transform: translateX(-50px);
+    }
+    50%{
+        transform: translateX(50px);
+    }
+    100%{
+        transform: translateX(-50px);
+    }
+}
+.text{
+    text-align: center;
+}
